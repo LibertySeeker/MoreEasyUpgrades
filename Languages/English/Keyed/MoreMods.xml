@@ -8,4 +8,6 @@
   <EU.DowngradeManagerStation>Downgrade this to a basic manager station</EU.DowngradeManagerStation>
   <EU.UpgradeWritersTable>Upgrade this to a  typewriter's table</EU.UpgradeWritersTable>
   <EU.DowngradeWritersTable>Downgrade this to a manual writer's table</EU.DowngradeWritersTable>
+  <EU.UpgradeTaliasFurnace>Upgrade this to an electric alloy furnace</EU.UpgradeAlloyFurnace>
+  <EU.DowngradeTaliasFurnace>Downgrade this to a fueled alloy furnace</EU.DowngradeAlloyFurnace>
 </LanguageData>

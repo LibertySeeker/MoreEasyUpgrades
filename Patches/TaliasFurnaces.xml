@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--Talias Furnaces-->
+<Patch>
+  <Operation Class="PatchOperationSequence" MayRequire="talias.furnace">
+    <success>Always</success>
+    <operations>
+      <!-- Add the Upgrade comp to Fueled Alloy Furnace -->
+      <li Class="PatchOperationAdd" MayRequire="talias.furnace">
+        <xpath>/Defs/ThingDef[defName="talias_FueledFurnace"]/comps</xpath>
+        <value>
+          <li Class="EasyUpgrades.CompProperties_Upgradable">
+            <compClass>EasyUpgrades.CompUpgrade</compClass>
+            <linkedThing>talias_ElectricFurnace</linkedThing>
+            <keyedTooltipString>EU.UpgradeTaliasFurnace</keyedTooltipString>
+            <researchPrerequisites>
+              <li>Electricity</li>
+            </researchPrerequisites>
+            <additionalRequiredResources>
+              <Steel>20</Steel>
+              <ComponentIndustrial>2</ComponentIndustrial>
+            </additionalRequiredResources>
+          </li>
+        </value>
+      </li>
+      <!-- Add the Downgrade comp to Electric Alloy Furnace -->
+      <li Class="PatchOperationAdd" MayRequire="talias.furnace">
+        <xpath>/Defs/ThingDef[defName="talias_ElectricFurnace"]/comps</xpath>
+        <value>
+          <li Class="EasyUpgrades.CompProperties_Upgradable">
+            <compClass>EasyUpgrades.CompDowngrade</compClass>
+            <linkedThing>talias_FueledFurnace</linkedThing>
+            <keyedTooltipString>EU.DowngradeTaliasFurnace</keyedTooltipString>
+            <refundedResources>
+              <Steel>20</Steel>
+              <ComponentIndustrial>2</ComponentIndustrial>
+            </refundedResources>
+          </li>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+</Patch>
