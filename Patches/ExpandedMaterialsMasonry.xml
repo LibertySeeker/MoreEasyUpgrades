@@ -24,21 +24,7 @@
           </li>
         </value>
       </li>
-      <!-- Add the Downgrade comp to Rotary Kiln -->
-      <li Class="PatchOperationAdd" MayRequire="Argon.ExpandedMaterials.Masonry">
-        <xpath>/Defs/ThingDef[defName="EM_IndustrialKiln"]/comps</xpath>
-        <value>
-          <li Class="EasyUpgrades.CompProperties_Upgradable">
-            <compClass>EasyUpgrades.CompDowngrade</compClass>
-            <linkedThing>EM_Kiln</linkedThing>
-            <keyedTooltipString>EU.DowngradeKiln</keyedTooltipString>
-            <refundedResources>
-              <Steel>70</Steel>
-              <ComponentIndustrial>5</ComponentIndustrial>
-            </refundedResources>
-          </li>
-        </value>
-      </li>
+      <!-- No downgrade: the basic version is built from stone, and Easy Upgrades cannot charge for it -->
     </operations>
   </Operation>
 </Patch>

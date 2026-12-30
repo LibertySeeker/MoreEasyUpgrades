@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--Medieval Overhaul: downgrade only, Easy Upgrades already has the upgrade. The refund matches what it charges.
+No downgrade for the Cloth Spinner and Blast Furnace: the basic versions are built from wood or stone, and Easy Upgrades cannot charge for it-->
+<Patch>
+  <Operation Class="PatchOperationSequence" MayRequire="DankPyon.Medieval.Overhaul">
+    <success>Always</success>
+    <operations>
+      <!-- Add the Downgrade comp to Table Saw -->
+      <li Class="PatchOperationAdd" MayRequire="DankPyon.Medieval.Overhaul">
+        <xpath>/Defs/ThingDef[defName="DankPyon_SawTable"]/comps</xpath>
+        <value>
+          <li Class="EasyUpgrades.CompProperties_Upgradable">
+            <compClass>EasyUpgrades.CompDowngrade</compClass>
+            <linkedThing>DankPyon_Trestle</linkedThing>
+            <keyedTooltipString>EU.DowngradeSawTable</keyedTooltipString>
+            <refundedResources>
+              <Steel>10</Steel>
+              <ComponentIndustrial>1</ComponentIndustrial>
+            </refundedResources>
+          </li>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

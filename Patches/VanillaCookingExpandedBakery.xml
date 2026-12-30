@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--Vanilla Cooking Expanded - Bakery-->
+<Patch>
+  <Operation Class="PatchOperationSequence" MayRequire="VanillaExpanded.VCookEBakery">
+    <success>Always</success>
+    <operations>
+      <!-- Add the Upgrade comp to Fueled Bakery Oven -->
+      <li Class="PatchOperationAdd" MayRequire="VanillaExpanded.VCookEBakery">
+        <xpath>/Defs/ThingDef[defName="VCE_BakeryOven_Fueled"]/comps</xpath>
+        <value>
+          <li Class="EasyUpgrades.CompProperties_Upgradable">
+            <compClass>EasyUpgrades.CompUpgrade</compClass>
+            <linkedThing>VCE_BakeryOven_Electric</linkedThing>
+            <keyedTooltipString>EU.UpgradeBakeryOven</keyedTooltipString>
+            <researchPrerequisites>
+              <li>Electricity</li>
+              <li>VCE_DecorativeBaking</li>
+            </researchPrerequisites>
+            <additionalRequiredResources>
+              <Steel>80</Steel>
+              <ComponentIndustrial>2</ComponentIndustrial>
+            </additionalRequiredResources>
+          </li>
+        </value>
+      </li>
+      <!-- No downgrade: the basic version is built from stone, and Easy Upgrades cannot charge for it -->
+    </operations>
+  </Operation>
+</Patch>

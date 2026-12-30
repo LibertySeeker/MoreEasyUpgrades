@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <EU.UpgradeAlloyFurnace>Upgrade this to an electric alloy furnace</EU.UpgradeAlloyFurnace>
-  <EU.DowngradeAlloyFurnace>Downgrade this to a fueled alloy furnace</EU.DowngradeAlloyFurnace>
   <EU.UpgradeRepairTable>Upgrade this to an electric repair table</EU.UpgradeRepairTable>
   <EU.DowngradeRepairTable>Downgrade this to a simple repair table</EU.DowngradeRepairTable>
   <EU.UpgradeWritersTable>Upgrade this to a  typewriter's table</EU.UpgradeWritersTable>
@@ -9,7 +8,8 @@
   <EU.UpgradeTaliasFurnace>Upgrade this to an electric furnace</EU.UpgradeTaliasFurnace>
   <EU.DowngradeTaliasFurnace>Downgrade this to a fueled furnace</EU.DowngradeTaliasFurnace>
   <EU.UpgradeKiln>Upgrade this to a rotary kiln</EU.UpgradeKiln>
-  <EU.DowngradeKiln>Downgrade this to a kiln</EU.DowngradeKiln>
   <EU.UpgradeStewPot>Upgrade this to an electric stew pot</EU.UpgradeStewPot>
   <EU.DowngradeStewPot>Downgrade this to a wood-fired stew pot</EU.DowngradeStewPot>
+  <EU.UpgradeBakeryOven>Upgrade this to an electric bakery oven</EU.UpgradeBakeryOven>
+  <EU.DowngradeSawTable>Downgrade this to a trestle</EU.DowngradeSawTable>
 </LanguageData>

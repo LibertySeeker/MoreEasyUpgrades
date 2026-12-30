@@ -23,21 +23,7 @@
           </li>
         </value>
       </li>
-      <!-- Add the Downgrade comp to Electric Alloy Furnace -->
-      <li Class="PatchOperationAdd" MayRequire="Argon.ExpandedMaterials.Metals">
-        <xpath>/Defs/ThingDef[defName="EM_ElectricAlloyFurnace"]/comps</xpath>
-        <value>
-          <li Class="EasyUpgrades.CompProperties_Upgradable">
-            <compClass>EasyUpgrades.CompDowngrade</compClass>
-            <linkedThing>EM_FueledAlloyFurnace</linkedThing>
-            <keyedTooltipString>EU.DowngradeAlloyFurnace</keyedTooltipString>
-            <refundedResources>
-              <Steel>130</Steel>
-              <ComponentIndustrial>7</ComponentIndustrial>
-            </refundedResources>
-          </li>
-        </value>
-      </li>
+      <!-- No downgrade: the basic version is built from stone, and Easy Upgrades cannot charge for it -->
     </operations>
   </Operation>
 </Patch>
