@@ -4,10 +4,12 @@
   <EU.DowngradeAlloyFurnace>Downgrade this to a fueled alloy furnace</EU.DowngradeAlloyFurnace>
   <EU.UpgradeRepairTable>Upgrade this to an electric repair table</EU.UpgradeRepairTable>
   <EU.DowngradeRepairTable>Downgrade this to a simple repair table</EU.DowngradeRepairTable>
-  <EU.UpgradeManagerStation>Upgrade this to an computerized manager station</EU.UpgradeManagerStation>
-  <EU.DowngradeManagerStation>Downgrade this to a basic manager station</EU.DowngradeManagerStation>
   <EU.UpgradeWritersTable>Upgrade this to a  typewriter's table</EU.UpgradeWritersTable>
   <EU.DowngradeWritersTable>Downgrade this to a manual writer's table</EU.DowngradeWritersTable>
-  <EU.UpgradeTaliasFurnace>Upgrade this to an electric alloy furnace</EU.UpgradeAlloyFurnace>
-  <EU.DowngradeTaliasFurnace>Downgrade this to a fueled alloy furnace</EU.DowngradeAlloyFurnace>
+  <EU.UpgradeTaliasFurnace>Upgrade this to an electric furnace</EU.UpgradeTaliasFurnace>
+  <EU.DowngradeTaliasFurnace>Downgrade this to a fueled furnace</EU.DowngradeTaliasFurnace>
+  <EU.UpgradeKiln>Upgrade this to a rotary kiln</EU.UpgradeKiln>
+  <EU.DowngradeKiln>Downgrade this to a kiln</EU.DowngradeKiln>
+  <EU.UpgradeStewPot>Upgrade this to an electric stew pot</EU.UpgradeStewPot>
+  <EU.DowngradeStewPot>Downgrade this to a wood-fired stew pot</EU.DowngradeStewPot>
 </LanguageData>

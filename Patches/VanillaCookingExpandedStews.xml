@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--Vanilla Cooking Expanded - Stews, with VCE - Electric/Chemfuel Stew Pot-->
+<Patch>
+  <Operation Class="PatchOperationSequence" MayRequire="VanillaExpanded.VCookEStews,JXW.VCEElectricStewPot">
+    <success>Always</success>
+    <operations>
+      <!-- Add the Upgrade comp to Stew Pot -->
+      <li Class="PatchOperationAdd" MayRequire="VanillaExpanded.VCookEStews,JXW.VCEElectricStewPot">
+        <xpath>/Defs/ThingDef[defName="VCE_StewPot"]/comps</xpath>
+        <value>
+          <li Class="EasyUpgrades.CompProperties_Upgradable">
+            <compClass>EasyUpgrades.CompUpgrade</compClass>
+            <linkedThing>_VCE_ElectricStewPot</linkedThing>
+            <keyedTooltipString>EU.UpgradeStewPot</keyedTooltipString>
+            <researchPrerequisites>
+              <li>Electricity</li>
+              <li>VCE_StewCooking</li>
+            </researchPrerequisites>
+            <additionalRequiredResources>
+              <ComponentIndustrial>1</ComponentIndustrial>
+            </additionalRequiredResources>
+          </li>
+        </value>
+      </li>
+      <!-- Add the Downgrade comp to Electric Stew Pot -->
+      <li Class="PatchOperationAdd" MayRequire="VanillaExpanded.VCookEStews,JXW.VCEElectricStewPot">
+        <xpath>/Defs/ThingDef[defName="_VCE_ElectricStewPot"]/comps</xpath>
+        <value>
+          <li Class="EasyUpgrades.CompProperties_Upgradable">
+            <compClass>EasyUpgrades.CompDowngrade</compClass>
+            <linkedThing>VCE_StewPot</linkedThing>
+            <keyedTooltipString>EU.DowngradeStewPot</keyedTooltipString>
+            <refundedResources>
+              <ComponentIndustrial>1</ComponentIndustrial>
+            </refundedResources>
+          </li>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

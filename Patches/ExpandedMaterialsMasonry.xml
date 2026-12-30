@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--Expanded Materials: Masonry-->
+<Patch>
+  <Operation Class="PatchOperationSequence" MayRequire="Argon.ExpandedMaterials.Masonry">
+    <success>Always</success>
+    <operations>
+      <!-- Add the Upgrade comp to Kiln -->
+      <li Class="PatchOperationAdd" MayRequire="Argon.ExpandedMaterials.Masonry">
+        <xpath>/Defs/ThingDef[defName="EM_Kiln"]/comps</xpath>
+        <value>
+          <li Class="EasyUpgrades.CompProperties_Upgradable">
+            <compClass>EasyUpgrades.CompUpgrade</compClass>
+            <linkedThing>EM_IndustrialKiln</linkedThing>
+            <keyedTooltipString>EU.UpgradeKiln</keyedTooltipString>
+            <researchPrerequisites>
+              <li>Electricity</li>
+              <li>EM_Concrete</li>
+            </researchPrerequisites>
+            <additionalRequiredResources>
+              <Steel>70</Steel>
+              <ComponentIndustrial>5</ComponentIndustrial>
+            </additionalRequiredResources>
+          </li>
+        </value>
+      </li>
+      <!-- Add the Downgrade comp to Rotary Kiln -->
+      <li Class="PatchOperationAdd" MayRequire="Argon.ExpandedMaterials.Masonry">
+        <xpath>/Defs/ThingDef[defName="EM_IndustrialKiln"]/comps</xpath>
+        <value>
+          <li Class="EasyUpgrades.CompProperties_Upgradable">
+            <compClass>EasyUpgrades.CompDowngrade</compClass>
+            <linkedThing>EM_Kiln</linkedThing>
+            <keyedTooltipString>EU.DowngradeKiln</keyedTooltipString>
+            <refundedResources>
+              <Steel>70</Steel>
+              <ComponentIndustrial>5</ComponentIndustrial>
+            </refundedResources>
+          </li>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

@@ -5,6 +5,17 @@
   <Operation Class="PatchOperationSequence" MayRequire="VanillaExpanded.VBooksE">
     <success>Always</success>
     <operations>
+      <!-- The Writers Table has no comps section of its own, so add an empty one if it is missing -->
+      <li Class="PatchOperationConditional" MayRequire="VanillaExpanded.VBooksE">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName="VBE_WritersTable"]/comps</xpath>
+        <nomatch Class="PatchOperationAdd">
+          <xpath>/Defs/ThingDef[defName="VBE_WritersTable"]</xpath>
+          <value>
+            <comps />
+          </value>
+        </nomatch>
+      </li>
       <!-- Add the Upgrade comp to Writer Table -->
       <li Class="PatchOperationAdd" MayRequire="VanillaExpanded.VBooksE">
         <xpath>/Defs/ThingDef[defName="VBE_WritersTable"]/comps</xpath>

@@ -17,8 +17,8 @@
               <li>Electricity</li>
             </researchPrerequisites>
             <additionalRequiredResources>
-              <Steel>50</Steel>
-              <ComponentIndustrial>3</ComponentIndustrial>
+              <Steel>130</Steel>
+              <ComponentIndustrial>7</ComponentIndustrial>
             </additionalRequiredResources>
           </li>
         </value>
@@ -32,8 +32,8 @@
             <linkedThing>EM_FueledAlloyFurnace</linkedThing>
             <keyedTooltipString>EU.DowngradeAlloyFurnace</keyedTooltipString>
             <refundedResources>
-              <Steel>50</Steel>
-              <ComponentIndustrial>3</ComponentIndustrial>
+              <Steel>130</Steel>
+              <ComponentIndustrial>7</ComponentIndustrial>
             </refundedResources>
           </li>
         </value>
